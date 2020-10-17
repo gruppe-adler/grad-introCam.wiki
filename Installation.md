@@ -13,4 +13,5 @@ class cfgFunctions {
 
 ## File
 Für die Scenen bestimmung wird eine Datei in dem `USER` Ordner im Template benötigt.
+
 `USER\userIntro.sqf`
