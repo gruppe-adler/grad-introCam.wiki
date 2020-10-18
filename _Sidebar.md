@@ -7,3 +7,7 @@
 SHOT TYPES
 ===============
 * [[CAMERA]]
+* [[MOVE]]
+* [[ATTACH]]
+* [[ROTATE]]
+* [[BLEND]]
