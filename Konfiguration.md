@@ -9,7 +9,7 @@ GRAD_introCam_shotDefinitions = [];
 
 Bsp:
 
-GRAD_introCam_shotDefinitions = [
+GRAD_introCam_shotDefinitions = [ <br/>
 	["CAMERA", 3, camPos_01, camTarget_01, 1, true, true, 2],
 	["MOVE", 5, camPos_01, camTarget_02],
 	["BLEND", 10, ["DYNAMIC", "<t color='#ff0000' size = '.8'>OMG, some Text</t>",-1,-1,6,1,1], 1, 3],
