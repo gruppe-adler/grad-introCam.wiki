@@ -1,7 +1,7 @@
 Rotiert die Kamera um ein gegbenes Objekt.
 
-["ROTATE", duration, target, height, radius, startingAngle, endAngle, clockwise (optional), rise (optional)]
-
+| Variable | Typ | Default | Beschreibung |
+|---|---|---|---|
 | Duration | NUMBER | NONE | Zeit die die Kamera um das Objekt rotiert |
 | Target | OBJECT / POSITION | NONE | Objekt/Position um die die Kamera rotiert  |
 | Height | NUMBER | 5 | Höhe der Kamera über dem Boden |
