@@ -10,7 +10,7 @@ Erzeugt eine Schwarzblende und Zeit
 
 TEXTTYPE:
 | Typ | Link |
-|---|---|---|
+|---|---|
 | PLAIN | https://community.bistudio.com/wiki/BIS_fnc_textTiles |
 | DYNAMIC | https://community.bistudio.com/wiki/BIS_fnc_dynamicText |
 | TYPETEXT | https://community.bistudio.com/wiki/BIS_fnc_typeText |
