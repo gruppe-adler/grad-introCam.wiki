@@ -3,3 +3,6 @@
 * [[Home]]
 * [[Installation]]
 * [[Konfiguration]]
+
+SHOT TYPES
+===============
