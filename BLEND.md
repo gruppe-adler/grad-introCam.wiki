@@ -9,8 +9,11 @@ Erzeugt eine Schwarzblende und Zeit
 | EXTENSION | NUMBER | 0 | Überlaufszeit|
 
 TEXTTYPE:
-| Typ | Giphy | Link |
+| Typ | Link |
 |---|---|---|
-| PLAIN | ![](https://community.bistudio.com/wikidata/images/thumb/2/24/BIS_fnc_textTiles.gif/400px-BIS_fnc_textTiles.gif)
- | https://community.bistudio.com/wiki/BIS_fnc_textTiles |
+| PLAIN | https://community.bistudio.com/wiki/BIS_fnc_textTiles |
+| DYNAMIC | https://community.bistudio.com/wiki/BIS_fnc_dynamicText |
+| TYPETEXT | https://community.bistudio.com/wiki/BIS_fnc_typeText |
+| TYPETEXT2 | https://community.bistudio.com/wiki/BIS_fnc_typeText2 |
+| INFOTEXT | https://community.bistudio.com/wiki/BIS_fnc_infoText |
 
