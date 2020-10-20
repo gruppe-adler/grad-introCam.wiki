@@ -7,7 +7,7 @@ Kamera Parameters
 | Target | OBJECT / POSITION | NONE | Objekt/Position auf die die Kamera schaut  |
 | Zoom Factor | NUMBER | 1 | Prozentualer anteil des Kamera Zooms, 1 = 100% |
 | Show Borders | BOOLEAN | true | Definiert ob scharze Abgrenzung oben und unten erscheinen|
-| Fade | BOOLEAN | true |Aktieviert einen Fade In Effekt |
+| Fade | BOOLEAN | true |Aktiviert einen Fade In Effekt |
 | Fade Time | NUMBER | 1 | Zeit die der Fade anaduert|
 | Fade Text | STRING | "" | Text, der beim Fade angezeigt wird|
 | Camera Effect | STRING | "internal" | [Siehe Link](https://community.bistudio.com/wiki/cameraEffect) |
