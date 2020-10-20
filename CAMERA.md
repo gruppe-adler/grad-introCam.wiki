@@ -5,7 +5,7 @@ Kamera Parameters
 | Duration | NUMBER | NONE | Zeit die für das erstellen der Kamera und die erste Szene benutzt wird |
 | Position | OBJECT / POSITION | NONE | Objekt/Position an der die Kamera erstellt wird |
 | Target | OBJECT / POSITION | NONE | Objekt/Position auf die die Kamera schaut  |
-| Zoom Factor | NUMBER | 1 | Prozentualer Anteil des Kamera Zooms, 1 = 100% |
+| Zoom Factor | NUMBER | 0.75 | Prozentualer Anteil des Kamera Zooms, 1 = 100% |
 | Show Borders | BOOLEAN | true | Definiert ob scharze Abgrenzung oben und unten erscheinen|
 | Fade | BOOLEAN | true |Aktiviert einen Fade In Effekt |
 | Fade Time | NUMBER | 1 | Zeit die der Fade anaduert|
