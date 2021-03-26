@@ -9,4 +9,4 @@ Rotiert die Kamera um ein gegbenes Objekt.
 | Starting Angle | NUMBER | 0 | Anfangswinkel vom Ziel aus |
 | End Angle | NUMBER | 1 | Endwinkel vom Ziel aus |
 | Clockwise | BOOLEAN | true | Definiert die Richtung in die Rotiert wird |
-| Rise | NUMBER | false | Definiert ob die Kamera sich in der Höhe |
+| Rise | NUMBER | false | Definiert ob die Kamera sich in der Höhe nach oben hin verändert|
