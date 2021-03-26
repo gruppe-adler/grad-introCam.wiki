@@ -1,11 +1,15 @@
 ## Play on Start, sorgt dafür das beim Missionsstart das Intro abgespielt wird.
-GRAD_introCam_playOnStart = true;
+`GRAD_introCam_playOnStart = true;`
+
+Alternativ kann mann das Intro händisch triggern durch diesen befehl:
+
+ `[GRAD_introCam_shotDefinitions, false] remoteExec ["GRAD_introCam_fnc_play", [0,-2] select isDedicated, false];`
 
 ## Allow for JIP, spielt das Intro auch für Spieler die nachjoinen ab.
-GRAD_introCam_allowForJIP = false;
+`GRAD_introCam_allowForJIP = false;`
 
 # Shot Definitions, in diesem Array werden die Shots definiert.
-GRAD_introCam_shotDefinitions = [];
+`GRAD_introCam_shotDefinitions = [];`
 
 Bsp:
 
